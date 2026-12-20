@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Sathvik%20Haridasu&fontSize=60&fontAlignY=38&desc=I%20build%20things%20fast%2C%20and%20a%20few%20of%20them%20have%20won&descAlignY=58&animation=fadeIn" width="100%" alt="Sathvik Haridasu banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Sathvik%20Haridasu&fontSize=60&fontAlignY=38&desc=I%20have%20no%20special%20talents.%20I%20am%20only%20passionately%20curious.&descAlignY=58&animation=fadeIn" width="100%" alt="Sathvik Haridasu banner"/>
 
 <a href="https://github.com/SathvikHaridasu">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Sathvik+%F0%9F%91%8B;Honours+Math+%40+University+of+Waterloo+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%92%BB;Hackathon+Winner+%26+Organizer+%F0%9F%8F%86;Turning+ideas+into+reality+%F0%9F%9A%80" alt="Typing animation"/>
@@ -78,8 +78,6 @@ Add a short description of MarketHarvest here.
 
 </div>
 
-> 💡 **Tip:** Pin your best 6 repos on your profile and link them above with `[Repo Name](https://github.com/SathvikHaridasu/repo-name)`.
-
 ---
 
 ## 🛠️ Tech Arsenal
@@ -120,6 +118,8 @@ Add a short description of MarketHarvest here.
 ## 🤝 Let's Connect
 
 <div align="center">
+
+I'm always up for hackathon teams, collabs, and nerdy conversations about math and code. Say hi! 👇
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SathvikHaridasu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathvik-haridasu/)
