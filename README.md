@@ -121,8 +121,6 @@ Add a short description of MarketHarvest here.
 
 <div align="center">
 
-I'm always up for hackathon teams, collabs, and nerdy conversations about math and code. Say hi! 👇
-
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SathvikHaridasu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathvik-haridasu/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sathvikharidasu.vercel.app)
