@@ -1,13 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Sathvik%20Haridasu&fontSize=60&fontAlignY=38&desc=I%20have%20no%20special%20talents.%20I%20am%20only%20passionately%20curious.&descAlignY=58&animation=fadeIn" width="100%" alt="Sathvik Haridasu banner"/>
-
-<br/>
-
-<i>— Albert Einstein</i>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Sathvik%20Haridasu&fontSize=60&fontAlignY=50&animation=fadeIn" width="100%" alt="Sathvik Haridasu banner"/>
 
 <a href="https://github.com/SathvikHaridasu">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Sathvik+%F0%9F%91%8B;Honours+Math+%40+University+of+Waterloo+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%92%BB;Hackathon+Winner+%26+Organizer+%F0%9F%8F%86;Turning+ideas+into+reality+%F0%9F%9A%80" alt="Typing animation"/>
