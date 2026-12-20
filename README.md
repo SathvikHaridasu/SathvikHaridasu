@@ -10,7 +10,7 @@
 <br/>
 
 <a href="https://sathvikharidasu.vercel.app/">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit%20My%20Website-sathvikharidasu.vercel.app-FF5722?style=for-the-badge&labelColor=0D1117" alt="Visit my website"/>
+  <img src="https://img.shields.io/badge/-VISIT%20MY%20WEBSITE-FF5722?style=for-the-badge&logo=vercel&logoColor=white" height="42" alt="Visit my website"/>
 </a>
 
 <br/><br/>
